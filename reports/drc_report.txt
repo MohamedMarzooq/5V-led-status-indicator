@@ -1,0 +1,21 @@
+** Drc report for 5V_LED_Status_Indicator.kicad_pcb **
+** Created on 2026-12-20T17:34:17 **
+** Report includes: Errors, Warnings **
+
+** Found 1 DRC violations **
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(136.0000 mm, 112.5000 mm): Footprint D1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,4 @@
+Reference,Value,Footprint,Description,Manufacturer,Part Number,Qty
+D1,LED,LED_THT:LED_D5.0mm,Red 5mm through-hole LED (Vf approx 2.0V, 20mA max),,1
+J1,Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,2-pin 2.54mm through-hole header,,1
+R1,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1k ohm 1% 0.25W axial resistor,,1

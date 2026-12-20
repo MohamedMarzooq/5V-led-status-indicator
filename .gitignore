@@ -1,0 +1,16 @@
+# KiCad temp / lock files
+*.lck
+~*
+*.kicad_prl
+
+# KiCad backups
+*-backups/
+_autosave-*
+
+# History plugin
+.history/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
