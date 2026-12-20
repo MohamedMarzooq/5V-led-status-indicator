@@ -1,0 +1,37 @@
+name: KiCad Checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  erc-drc:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # The files are saved by KiCad 10, so the CLI must be KiCad 10+.
+      - name: Install KiCad CLI
+        run: |
+          sudo add-apt-repository --yes ppa:kicad/kicad-10.0-releases
+          sudo apt-get update
+          sudo apt-get install --yes kicad
+
+      - name: Electrical Rules Check (ERC)
+        run: |
+          kicad-cli sch erc --severity-error --exit-code-violations \
+            --output erc.txt 5V_LED_Status_Indicator.kicad_sch
+
+      - name: Design Rules Check (DRC)
+        run: |
+          kicad-cli pcb drc --severity-error --exit-code-violations \
+            --output drc.txt 5V_LED_Status_Indicator.kicad_pcb
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kicad-reports
+          path: |
+            erc.txt
+            drc.txt

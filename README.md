@@ -34,6 +34,10 @@ J1.1 (+5V) ── R1 ── D1 anode (A) ── D1 cathode (K) ── J1.2 (GND)
 
 ![PCB](docs/pcb_layout.svg)
 
+3D render:
+
+![3D render](docs/pcb_3d.png)
+
 - 40 × 25 mm board, 1.6 mm thick, **single layer** – all routing on F.Cu, no vias
 - 0.4 mm tracks
 - All three nets fully routed:
@@ -78,3 +82,7 @@ kicad-cli pcb drc --severity-all 5V_LED_Status_Indicator.kicad_pcb
 3. Schematic: **Tools → Electrical Rules Check (ERC)**
 4. PCB: **Tools → Design Rules Check (DRC)**
 5. Manufacturing output is in `manufacturing/` (Gerbers + drill).
+
+## License
+
+MIT – see [LICENSE](LICENSE).
