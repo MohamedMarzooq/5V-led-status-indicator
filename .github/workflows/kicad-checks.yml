@@ -10,6 +10,7 @@ jobs:
     # Official KiCad image - guarantees the CLI matches the KiCad 10 file format
     container:
       image: kicad/kicad:10.0
+      options: --user root
     steps:
       - uses: actions/checkout@v4
 
